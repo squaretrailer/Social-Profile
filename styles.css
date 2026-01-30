@@ -1,0 +1,58 @@
+/* styling the body */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: linear-gradient(to right, #ece9e6, #ffffff);
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+/* styling the container */
+.container {
+    background-color: rgb(88, 88, 88);
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    width: 300px;
+}
+/* styling the container image */
+.container img {
+    border-radius: 50%;
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    margin-bottom: 15px;
+}
+/* styling the heading */
+.container h3 {
+    margin: 0;
+    font-size: 1.5rem;
+}
+.container h4 {
+    margin: 5px 0;
+    font-size: 1rem;
+    color: #eeeeee;
+}
+.container span p {
+    margin: 10px 0;
+    font-size: 0.9rem;
+    color: #333;
+}
+/* styling the buttons */
+.buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.buttons button {
+    border: none;
+    border-radius: 10px;
+    padding: 10px 20px;
+    cursor: pointer;
+    font-size: 1rem;
+}
